@@ -1,0 +1,32 @@
+# Generated builds and packages
+/Builds/
+/build/
+/build-*/
+/cmake-build-*/
+/dist/
+/.vs/
+/JuceLibraryCode/
+
+# IDE state and native build artifacts
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+*.vst3/
+*.component/
+*.aaxplugin/
+*.aaxdll
+*.pkg
+*.deb
+*.tar.gz
+*.log
+*.err
+.DS_Store
+Thumbs.db
